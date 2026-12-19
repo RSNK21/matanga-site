@@ -155,11 +155,6 @@ function App() {
       return "en";
     }
   });
-  const [newsIndex, setNewsIndex] = useState(0);
-  useEffect(() => {
-    const id = setInterval(() => setNewsIndex((i) => i + 1), 4500);
-    return () => clearInterval(id);
-  }, []);
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeFaq, setActiveFaq] = useState(0);
@@ -270,24 +265,6 @@ Message: ${formData.message || 'I would like to apply for MPA Admissions 2026-27
 
   return (
     <div className="site-wrap">
-      {/* 0. GOOD NEWS ANNOUNCEMENT STRIP */}
-      <div className="news-strip" role="region" aria-label={t.topNotice.newsBadge}>
-        <div className="container news-strip-inner">
-          <span className="news-badge">{t.topNotice.newsBadge}</span>
-          <span className="news-line" key={`${lang}-${newsIndex}`} aria-live="polite">
-            {t.topNotice.newsLines[newsIndex % t.topNotice.newsLines.length]}
-          </span>
-          <a
-            className="news-admin-btn"
-            href={`https://wa.me/918939689737?text=${encodeURIComponent(t.topNotice.adminMessage)}`}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <MessageCircle size={14} /> {t.topNotice.contactAdmin}
-          </a>
-        </div>
-      </div>
-
       {/* 1. TOP NOTICE & QUICK CONTACT BAR */}
       <div className="top-notice-bar">
         <div className="container top-notice-inner">
@@ -326,6 +303,36 @@ Message: ${formData.message || 'I would like to apply for MPA Admissions 2026-27
           </div>
         </div>
       </div>
+
+      {/* 1b. GOOD NEWS SCROLLING STRIP */}
+      <div className="news-strip" role="region" aria-label={t.topNotice.newsBadge}>
+        <div className="container news-strip-inner">
+          <div className="news-marquee">
+            <div className="news-track">
+              {[0, 1].map((copy) => (
+                <span className="news-group" key={copy} aria-hidden={copy === 1 ? "true" : undefined}>
+                  {t.topNotice.newsLines.map((line, i) => (
+                    <span className="news-item" key={i}>
+                      {i === 0 && <strong className="news-badge">{t.topNotice.newsBadge}</strong>}
+                      {line}
+                      <span className="news-sep">✦</span>
+                    </span>
+                  ))}
+                </span>
+              ))}
+            </div>
+          </div>
+          <a
+            className="news-admin-btn"
+            href={`https://wa.me/918939689737?text=${encodeURIComponent(t.topNotice.adminMessage)}`}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <MessageCircle size={13} /> {t.topNotice.contactAdmin}
+          </a>
+        </div>
+      </div>
+
 
       {/* 2. MAIN NAVIGATION */}
       <header className="site-header">
