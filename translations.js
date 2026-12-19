@@ -14,12 +14,12 @@ export const TRANSLATIONS = {
       affiliation: "Recognised by Kannada University, Hampi",
       newsBadge: "Good news",
       newsLines: [
-        "The last date for MPA 2026-27 applications has been extended.",
+        "The last date for MPA 2026-27 applications has been extended to Dec 23, 2026.",
         "There is still time to apply. Admissions remain open.",
-        "Have a question about the new date? Write to our admin, Sri Vijayasarathi."
+        "Have a question about applying? Write to our admin, Sri Vijayasarathi."
       ],
       contactAdmin: "Contact Admin",
-      adminMessage: "Namaskara Sri Vijayasarathi, I saw that the last date for MPA 2026-27 applications has been extended. Could you please share the new date and the next steps?"
+      adminMessage: "Namaskara Sri Vijayasarathi, I saw that the last date for MPA 2026-27 applications has been extended to Dec 23, 2026. Could you please guide me through the next steps?"
     },
 
     // Navigation Header
@@ -789,10 +789,10 @@ export const TRANSLATIONS = {
         exemptionNotice: "Applicants who have passed the Senior Exam in Karnataka Sangita or Bharatanatya are exempt from the entrance exam.",
         scheduleHeading: "Official Admission Schedule",
         scheduleDesc: "Key deadlines for MPA Admissions 2026-27:",
-        dateNoLateFeeLabel: "Last date for application without late fee",
-        dateNoLateFeeVal: "OCT 16, 2026",
-        dateLateFeeLabel: "Last date for application with late fee",
-        dateLateFeeVal: "OCT 31, 2026",
+        dateNoLateFeeLabel: "Last date for application (extended)",
+        dateNoLateFeeVal: "Dec 23, 2026",
+        dateLateFeeLabel: "",
+        dateLateFeeVal: "",
         preRegisterBtn: "Pre-Register Now",
         getUpdatesBtn: "Get Updates"
       }
@@ -820,7 +820,7 @@ export const TRANSLATIONS = {
         },
         {
           q: "What are the important admission dates?",
-          a: "Key admission deadlines for 2026-27: Last date for application without late fee is OCT 16, 2026, and last date for application with late fee is OCT 31, 2026."
+          a: "The last date for 2026-27 applications has been extended to Dec 23, 2026."
         },
         {
           q: "How can I apply?",
@@ -908,7 +908,7 @@ export const TRANSLATIONS = {
       applyModalEyebrow: "Admissions 2026-27",
       applyModalHeading: "Apply for Admission MPA course",
       applyModalSub: "Recognised by Kannada University, Hampi. Submit your preliminary registration below.",
-      applyModalNote: "Please submit this form for pre-registration and BMSS admin team will contact you and take you through further admission process. (Last date without late fee: OCT 16, 2026 | With late fee: OCT 31, 2026).",
+      applyModalNote: "Please submit this form for pre-registration and BMSS admin team will contact you and take you through further admission process. (Last date to apply: Dec 23, 2026)",
       fullName: "Full Name *",
       phoneWhatsApp: "Phone / WhatsApp Number *",
       program: "Program *",
@@ -942,12 +942,12 @@ export const TRANSLATIONS = {
       affiliation: "ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಹಂಪಿ ಮಾನ್ಯತೆ ಪಡೆದಿದೆ",
       newsBadge: "ಸಿಹಿ ಸುದ್ದಿ",
       newsLines: [
-        "MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ವಿಸ್ತರಿಸಲಾಗಿದೆ.",
+        "MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಡಿಸೆಂಬರ್ ೨೩, ೨೦೨೬ರವರೆಗೆ ವಿಸ್ತರಿಸಲಾಗಿದೆ.",
         "ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಇನ್ನೂ ಸಮಯವಿದೆ. ಪ್ರವೇಶ ಮುಂದುವರಿದಿದೆ.",
-        "ಹೊಸ ದಿನಾಂಕದ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಇದೆಯೇ? ನಮ್ಮ ಆಡಳಿತಾಧಿಕಾರಿ ಶ್ರೀ ವಿಜಯಸಾರಥಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+        "ಅರ್ಜಿ ಸಲ್ಲಿಕೆಯ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಇದೆಯೇ? ನಮ್ಮ ಆಡಳಿತಾಧಿಕಾರಿ ಶ್ರೀ ವಿಜಯಸಾರಥಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ."
       ],
       contactAdmin: "ಆಡಳಿತಾಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ",
-      adminMessage: "ನಮಸ್ಕಾರ ಶ್ರೀ ವಿಜಯಸಾರಥಿ ಅವರೇ, MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕ ವಿಸ್ತರಣೆಯಾಗಿದೆ ಎಂದು ತಿಳಿಯಿತು. ದಯವಿಟ್ಟು ಹೊಸ ದಿನಾಂಕ ಮತ್ತು ಮುಂದಿನ ಹಂತಗಳನ್ನು ತಿಳಿಸುವಿರಾ?"
+      adminMessage: "ನಮಸ್ಕಾರ ಶ್ರೀ ವಿಜಯಸಾರಥಿ ಅವರೇ, MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕ ಡಿಸೆಂಬರ್ ೨೩, ೨೦೨೬ರವರೆಗೆ ವಿಸ್ತರಣೆಯಾಗಿದೆ ಎಂದು ತಿಳಿಯಿತು. ದಯವಿಟ್ಟು ಮುಂದಿನ ಹಂತಗಳನ್ನು ತಿಳಿಸುವಿರಾ?"
     },
 
     // Navigation Header
@@ -1717,10 +1717,10 @@ export const TRANSLATIONS = {
         exemptionNotice: "ಕರ್ನಾಟಕ ಸಂಗೀತ ಅಥವಾ ಭರತನಾಟ್ಯ ಸೀನಿಯರ್ ಪರೀಕ್ಷೆಯಲ್ಲಿ ಉತ್ತೀರ್ಣರಾದ ಅಭ್ಯರ್ಥಿಗಳಿಗೆ ಪ್ರವೇಶ ಪರೀಕ್ಷೆಯಿಂದ ವಿನಾಯಿತಿ ನೀಡಲಾಗಿದೆ.",
         scheduleHeading: "ಅಧಿಕೃತ ಪ್ರವೇಶ ವೇಳಾಪಟ್ಟಿ",
         scheduleDesc: "೨೦೨೬-೨೭ರ ಎಂ.ಪಿ.ಎ ಪ್ರವೇಶದ ಪ್ರಮುಖ ದಿನಾಂಕಗಳು:",
-        dateNoLateFeeLabel: "ದಂಡ ಶುಲ್ಕವಿಲ್ಲದೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಕೊನೆಯ ದಿನಾಂಕ",
-        dateNoLateFeeVal: "ಅಕ್ಟೋಬರ್ ೧೬, ೨೦೨೬",
-        dateLateFeeLabel: "ದಂಡ ಶುಲ್ಕದೊಂದಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಕೊನೆಯ ದಿನಾಂಕ",
-        dateLateFeeVal: "ಅಕ್ಟೋಬರ್ ೩೧, ೨೦೨೬",
+        dateNoLateFeeLabel: "ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಕೊನೆಯ ದಿನಾಂಕ (ವಿಸ್ತರಿಸಲಾಗಿದೆ)",
+        dateNoLateFeeVal: "ಡಿಸೆಂಬರ್ ೨೩, ೨೦೨೬",
+        dateLateFeeLabel: "",
+        dateLateFeeVal: "",
         preRegisterBtn: "ಈಗಲೇ ಮುಂಗಡ ನೋಂದಣಿ ಮಾಡಿ",
         getUpdatesBtn: "ವಿವರಗಳನ್ನು ಪಡೆಯಿರಿ"
       }
@@ -1748,7 +1748,7 @@ export const TRANSLATIONS = {
         },
         {
           q: "ಪ್ರವೇಶದ ಪ್ರಮುಖ ದಿನಾಂಕಗಳು ಯಾವುವು?",
-          a: "೨೦೨೬-೨೭ರ ಪ್ರವೇಶ ವೇಳಾಪಟ್ಟಿ: ದಂಡ ಶುಲ್ಕವಿಲ್ಲದೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಕೊನೆಯ ದಿನಾಂಕ ಅಕ್ಟೋಬರ್ ೧೬, ೨೦೨೬ ಮತ್ತು ದಂಡ ಶುಲ್ಕದೊಂದಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಕೊನೆಯ ದಿನಾಂಕ ಅಕ್ಟೋಬರ್ ೩೧, ೨೦೨೬."
+          a: "೨೦೨೬-೨೭ರ ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಡಿಸೆಂಬರ್ ೨೩, ೨೦೨೬ರವರೆಗೆ ವಿಸ್ತರಿಸಲಾಗಿದೆ."
         },
         {
           q: "2026-27ರ ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವುದು ಹೇಗೆ?",
@@ -1836,7 +1836,7 @@ export const TRANSLATIONS = {
       applyModalEyebrow: "ಪ್ರವೇಶ 2026-27",
       applyModalHeading: "ಎಂ.ಪಿ.ಎ ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
       applyModalSub: "ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಹಂಪಿ ಮಾನ್ಯತೆ ಪಡೆದಿದೆ. ನಿಮ್ಮ ಪೂರ್ವಭಾವಿ ನೋಂದಣಿ ಅರ್ಜಿಯನ್ನು ಸಲ್ಲಿಸಿ.",
-      applyModalNote: "ದಯವಿಟ್ಟು ಮುಂಗಡ ನೋಂದಣಿಗಾಗಿ ಈ ಫಾರ್ಮ್ ಅನ್ನು ಸಲ್ಲಿಸಿ. ಬಿ.ಎಂ.ಎಸ್.ಎಸ್. ಆಡಳಿತ ತಂಡವು ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ ಮುಂದಿನ ಪ್ರವೇಶ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನಡೆಸಲಿದೆ. (ದಂಡ ಶುಲ್ಕವಿಲ್ಲದೆ ಕೊನೆಯ ದಿನಾಂಕ: ಅಕ್ಟೋಬರ್ ೧೬, ೨೦೨೬ | ದಂಡ ಶುಲ್ಕದೊಂದಿಗೆ: ಅಕ್ಟೋಬರ್ ೩೧, ೨೦೨೬).",
+      applyModalNote: "ದಯವಿಟ್ಟು ಮುಂಗಡ ನೋಂದಣಿಗಾಗಿ ಈ ಫಾರ್ಮ್ ಅನ್ನು ಸಲ್ಲಿಸಿ. ಬಿ.ಎಂ.ಎಸ್.ಎಸ್. ಆಡಳಿತ ತಂಡವು ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ ಮುಂದಿನ ಪ್ರವೇಶ ಪ್ರಕ್ರಿಯೆಯನ್ನು ನಡೆಸಲಿದೆ. (ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಕೊನೆಯ ದಿನಾಂಕ: ಡಿಸೆಂಬರ್ ೨೩, ೨೦೨೬)",
       fullName: "ಪೂರ್ಣ ಹೆಸರು *",
       phoneWhatsApp: "ದೂರವಾಣಿ / ವಾಟ್ಸಾಪ್ ಸಂಖ್ಯೆ *",
       program: "ಕೋರ್ಸ್ *",

@@ -1197,17 +1197,18 @@ Message: ${formData.message || 'I would like to apply for MPA Admissions 2026-27
                           boxShadow: "0 2px 6px rgba(0,0,0,0.03)"
                         }}
                       >
-                        <span style={{ fontSize: "0.78rem", textTransform: "uppercase", letterSpacing: "0.04em", color: "var(--ink-muted)", fontWeight: 600 }}>
+                        <span style={{ fontSize: "0.78rem", color: "var(--ink-muted)", fontWeight: 500 }}>
                           {t.admissions.sidebar.dateNoLateFeeLabel}
                         </span>
                         <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                           <CalendarDays size={18} style={{ color: "var(--gold-antique)", flexShrink: 0 }} />
-                          <span style={{ fontSize: "1.1rem", fontWeight: 700, color: "var(--maroon-darkest)", fontFamily: "var(--font-serif)" }}>
+                          <span style={{ fontSize: "1.1rem", fontWeight: 600, color: "var(--maroon-darkest)", fontFamily: "var(--font-serif)" }}>
                             {t.admissions.sidebar.dateNoLateFeeVal}
                           </span>
                         </div>
                       </div>
 
+                      {t.admissions.sidebar.dateLateFeeVal && (
                       <div
                         style={{
                           background: "#fff",
@@ -1221,16 +1222,17 @@ Message: ${formData.message || 'I would like to apply for MPA Admissions 2026-27
                           boxShadow: "0 2px 6px rgba(0,0,0,0.03)"
                         }}
                       >
-                        <span style={{ fontSize: "0.78rem", textTransform: "uppercase", letterSpacing: "0.04em", color: "var(--ink-muted)", fontWeight: 600 }}>
+                        <span style={{ fontSize: "0.78rem", color: "var(--ink-muted)", fontWeight: 500 }}>
                           {t.admissions.sidebar.dateLateFeeLabel}
                         </span>
                         <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
                           <Clock size={18} style={{ color: "var(--maroon-deep)", flexShrink: 0 }} />
-                          <span style={{ fontSize: "1.1rem", fontWeight: 700, color: "var(--maroon-deep)", fontFamily: "var(--font-serif)" }}>
+                          <span style={{ fontSize: "1.1rem", fontWeight: 600, color: "var(--maroon-deep)", fontFamily: "var(--font-serif)" }}>
                             {t.admissions.sidebar.dateLateFeeVal}
                           </span>
                         </div>
                       </div>
+                      )}
                     </div>
                   )}
 
@@ -1245,8 +1247,8 @@ Message: ${formData.message || 'I would like to apply for MPA Admissions 2026-27
                     <a
                       href={`https://wa.me/918939689737?text=${encodeURIComponent(
                         lang === "kn"
-                          ? "ನಮಸ್ಕಾರ ಬಿ.ಎಂ.ಎಸ್.ಎಸ್.ಎ, 2026-27ರ ಪ್ರವೇಶ ದಿನಾಂಕಗಳ ಕುರಿತು (ಅರ್ಜಿ ಕೊನೆಯ ದಿನಾಂಕ: ಅಕ್ಟೋಬರ್ ೧೬ / ೩೧, ೨೦೨೬) ಮಾಹಿತಿ ಕಳುಹಿಸಿ."
-                          : "Hello BMSSA, I would like to inquire about the MPA 2026-27 admissions (Application deadlines: Oct 16 / Oct 31, 2026)."
+                          ? "ನಮಸ್ಕಾರ ಬಿ.ಎಂ.ಎಸ್.ಎಸ್.ಎ, 2026-27ರ ಪ್ರವೇಶ ದಿನಾಂಕಗಳ ಕುರಿತು (ಅರ್ಜಿ ಕೊನೆಯ ದಿನಾಂಕ: ಡಿಸೆಂಬರ್ ೨೩, ೨೦೨೬) ಮಾಹಿತಿ ಕಳುಹಿಸಿ."
+                          : "Hello BMSSA, I would like to inquire about the MPA 2026-27 admissions (last date to apply: Dec 23, 2026)."
                       )}`}
                       className="btn btn-whatsapp"
                       style={{ flex: "1 1 140px" }}
