@@ -11,7 +11,15 @@ export const TRANSLATIONS = {
       pill: "ADMISSIONS 2026-27 OPEN",
       text: "Master of Performing Arts (MPA) in Karnataka Sangita and Bharatanatya",
       whatsappEnquiry: "WhatsApp Enquiry",
-      affiliation: "Recognised by Kannada University, Hampi"
+      affiliation: "Recognised by Kannada University, Hampi",
+      newsBadge: "Good news!",
+      newsLines: [
+        "Good news! The last date for MPA 2026-27 applications has been extended.",
+        "There is still time to apply. Admissions remain open.",
+        "Have a question about the new date? Write to our admin, Sri Vijayasarathi."
+      ],
+      contactAdmin: "Contact Admin",
+      adminMessage: "Namaskara Sri Vijayasarathi, I saw that the last date for MPA 2026-27 applications has been extended. Could you please share the new date and the next steps?"
     },
 
     // Navigation Header
@@ -931,7 +939,15 @@ export const TRANSLATIONS = {
       pill: "ಪ್ರವೇಶ 2026-27 ಪ್ರಾರಂಭ",
       text: "ಕರ್ನಾಟಕ ಸಂಗೀತ ಮತ್ತು ಭರತನಾಟ್ಯದಲ್ಲಿ ಪ್ರದರ್ಶನ ಕಲೆಗಳ ಸ್ನಾತಕೋತ್ತರ (MPA) ಪದವಿ",
       whatsappEnquiry: "ವಾಟ್ಸಾಪ್ ವಿಚಾರಣೆ",
-      affiliation: "ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಹಂಪಿ ಮಾನ್ಯತೆ ಪಡೆದಿದೆ"
+      affiliation: "ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಹಂಪಿ ಮಾನ್ಯತೆ ಪಡೆದಿದೆ",
+      newsBadge: "ಸಿಹಿ ಸುದ್ದಿ!",
+      newsLines: [
+        "ಸಿಹಿ ಸುದ್ದಿ! MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ವಿಸ್ತರಿಸಲಾಗಿದೆ.",
+        "ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಇನ್ನೂ ಸಮಯವಿದೆ. ಪ್ರವೇಶ ಮುಂದುವರಿದಿದೆ.",
+        "ಹೊಸ ದಿನಾಂಕದ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಇದೆಯೇ? ನಮ್ಮ ಆಡಳಿತಾಧಿಕಾರಿ ಶ್ರೀ ವಿಜಯಸಾರಥಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      ],
+      contactAdmin: "ಆಡಳಿತಾಧಿಕಾರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ",
+      adminMessage: "ನಮಸ್ಕಾರ ಶ್ರೀ ವಿಜಯಸಾರಥಿ ಅವರೇ, MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕ ವಿಸ್ತರಣೆಯಾಗಿದೆ ಎಂದು ತಿಳಿಯಿತು. ದಯವಿಟ್ಟು ಹೊಸ ದಿನಾಂಕ ಮತ್ತು ಮುಂದಿನ ಹಂತಗಳನ್ನು ತಿಳಿಸುವಿರಾ?"
     },
 
     // Navigation Header
