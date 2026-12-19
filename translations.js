@@ -14,7 +14,7 @@ export const TRANSLATIONS = {
       affiliation: "Recognised by Kannada University, Hampi",
       newsBadge: "Good news!",
       newsLines: [
-        "Good news! The last date for MPA 2026-27 applications has been extended.",
+        "The last date for MPA 2026-27 applications has been extended.",
         "There is still time to apply. Admissions remain open.",
         "Have a question about the new date? Write to our admin, Sri Vijayasarathi."
       ],
@@ -942,7 +942,7 @@ export const TRANSLATIONS = {
       affiliation: "ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಹಂಪಿ ಮಾನ್ಯತೆ ಪಡೆದಿದೆ",
       newsBadge: "ಸಿಹಿ ಸುದ್ದಿ!",
       newsLines: [
-        "ಸಿಹಿ ಸುದ್ದಿ! MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ವಿಸ್ತರಿಸಲಾಗಿದೆ.",
+        "MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ವಿಸ್ತರಿಸಲಾಗಿದೆ.",
         "ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಇನ್ನೂ ಸಮಯವಿದೆ. ಪ್ರವೇಶ ಮುಂದುವರಿದಿದೆ.",
         "ಹೊಸ ದಿನಾಂಕದ ಬಗ್ಗೆ ಪ್ರಶ್ನೆ ಇದೆಯೇ? ನಮ್ಮ ಆಡಳಿತಾಧಿಕಾರಿ ಶ್ರೀ ವಿಜಯಸಾರಥಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ."
       ],
