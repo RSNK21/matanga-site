@@ -149,17 +149,17 @@ const ACTIVITY_ICONS = [Landmark, BookOpen, Sparkles, Users];
    ========================================================================== */
 function App() {
   const [lang, setLang] = useState(() => {
-  const [newsIndex, setNewsIndex] = useState(0);
-  useEffect(() => {
-    const id = setInterval(() => setNewsIndex((i) => i + 1), 4500);
-    return () => clearInterval(id);
-  }, []);
     try {
       return localStorage.getItem("bmssa_lang") || "en";
     } catch (e) {
       return "en";
     }
   });
+  const [newsIndex, setNewsIndex] = useState(0);
+  useEffect(() => {
+    const id = setInterval(() => setNewsIndex((i) => i + 1), 4500);
+    return () => clearInterval(id);
+  }, []);
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeFaq, setActiveFaq] = useState(0);
