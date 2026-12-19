@@ -8,11 +8,11 @@ export const TRANSLATIONS = {
   en: {
     // Top Notice Bar
     topNotice: {
-      pill: "ADMISSIONS 2026-27 OPEN",
+      pill: "Admissions 2026-27 open",
       text: "Master of Performing Arts (MPA) in Karnataka Sangita and Bharatanatya",
       whatsappEnquiry: "WhatsApp Enquiry",
       affiliation: "Recognised by Kannada University, Hampi",
-      newsBadge: "Good news!",
+      newsBadge: "Good news",
       newsLines: [
         "The last date for MPA 2026-27 applications has been extended.",
         "There is still time to apply. Admissions remain open.",
@@ -53,12 +53,12 @@ export const TRANSLATIONS = {
 
     // Hero Section
     hero: {
-      badge: "CULTURE • EDUCATION • TRADITION",
+      badge: "Culture • Education • Tradition",
       headlineLead: "Preserving tradition.",
       headlineHighlight: "Inspiring the next generation.",
       desc: "Bharateeya Matanga Samajik Samskrik Academy brings together Indian music, dance, scholarship and cultural activities in a contemporary learning environment.",
       recognitionPill: "Recognised by Kannada University, Hampi",
-      batchLinePrimary: "Admissions 2026-27 OPEN for Master of Performing Arts (MPA)",
+      batchLinePrimary: "Admissions 2026-27 open for Master of Performing Arts (MPA)",
       batchLineSub: "in Karnataka Sangita and Bharatanatya",
       exploreBtn: "Explore Admissions",
       discoverBtn: "Discover Our Academy",
@@ -265,15 +265,15 @@ export const TRANSLATIONS = {
           {
             id: "nagendra-shastri",
             name: "Dr. Srikantham Nagendra Shastri",
-            designation: "Renowned Scholar and Performing artist of Karnataka (Karnataka Sangita)",
+            designation: "Scholar and Performing artist of Karnataka (Karnataka Sangita)",
             department: "Karnataka Sangita",
             stampCategory: "SANGITA",
             image: "/images/dr-nagendra-shastry.jpg",
             phone: null,
-            shortBio: "Renowned Scholar and Performing artist of Karnataka (Karnataka Sangita). Torchbearer of the 40-generation Chintalapalli music lineage and Mysore Sadashiva Rao tradition.",
+            shortBio: "Scholar and Performing artist of Karnataka (Karnataka Sangita). Torchbearer of the 40-generation Chintalapalli music lineage and Mysore Sadashiva Rao tradition.",
             fullBio: "Vidwan Dr. Srikantham Nagendra Shastry is an acclaimed Carnatic classical vocalist, musicologist, and torchbearer of the 40-generation Chintalapalli music lineage and Mysore Sadashiva Rao tradition. Discipled under Mahamahopadhyaya Dr. R. Sathyanarayana, he is celebrated for his monumental contributions in editing rare compositions of the Mysore Royal Court and Mysore Sadashiva Rao. Having served in distinguished academic leadership capacities including the Academic Committee for Kalakshetra Foundation and Deputy Registrar of Maharani Cluster University, he serves as Senior Academic Mentor guiding the curriculum, Raga-Tana-Pallavi exegesis, and musicological treatises at BMSSA.",
             highlights: [
-              "Renowned Scholar & Performing Artist of Karnataka",
+              "Scholar & Performing Artist of Karnataka",
               "Torchbearer, 40-gen Chintalapalli Lineage",
               "Eminent Musicologist & Vocal Maestro",
               "Disciple of Dr. R. Sathyanarayana",
@@ -306,15 +306,15 @@ export const TRANSLATIONS = {
           {
             id: "prashanth-iyengar",
             name: "Vidwan Prashanth Iyengar",
-            designation: "Renowned Veena Artist & Scholar (Karnataka Sangita)",
+            designation: "Veena Artist & Scholar (Karnataka Sangita)",
             department: "Karnataka Sangita",
             stampCategory: "SANGITA",
             image: "/images/prashanth_iyengar.webp",
             phone: null,
-            shortBio: "Renowned Veena Artist & Scholar (Karnataka Sangita). Celebrated vainika known for virtuosity, extensive research, and international concerts.",
-            fullBio: "Vidwan Prashanth Iyengar is a renowned Veena virtuoso, composer, and music scholar. Celebrated for his mastery over the Saraswati Veena, innovative compositions, and marathon Veena concerts, he is deeply versed in the theoretical and practical depths of Karnataka Sangita and mentors students in instrumental technique, raga aesthetics, and tala intricacies.",
+            shortBio: "Veena Artist & Scholar (Karnataka Sangita). Celebrated vainika known for virtuosity, extensive research, and international concerts.",
+            fullBio: "Vidwan Prashanth Iyengar is a Veena virtuoso, composer, and music scholar. Celebrated for his mastery over the Saraswati Veena, innovative compositions, and marathon Veena concerts, he is deeply versed in the theoretical and practical depths of Karnataka Sangita and mentors students in instrumental technique, raga aesthetics, and tala intricacies.",
             highlights: [
-              "Renowned Saraswati Veena Virtuoso & Composer",
+              "Saraswati Veena Virtuoso & Composer",
               "Celebrated Performing Artist & Music Scholar",
               "World Record Holder for Marathon Veena Concerts",
               "Expert in Raga Exposition & Instrumental Technique"
@@ -323,16 +323,16 @@ export const TRANSLATIONS = {
           {
             id: "latha-laxmish",
             name: "Guru Latha Laxmish",
-            designation: "Renowned Guru and Performer (Bharatanatya)",
+            designation: "Guru and Performer (Bharatanatya)",
             department: "Bharatanatya",
             stampCategory: "NATYA",
             image: "/images/latha-laxmish.webp",
             fallbackImage: "/images/latha-laxmish.jpg",
             phone: null,
-            shortBio: "Renowned Guru and Performer (Bharatanatya). Distinguished exponent and teacher who has trained generations of classical dancers.",
-            fullBio: "Guru Latha Laxmish is an eminent Bharatanatya guru and performer with a rich artistic lineage. Renowned for her rigorous adavu training, expressive abhinaya, and mastery of traditional margam repertoire, she serves as a revered guru guiding students towards stage mastery and classical excellence.",
+            shortBio: "Guru and Performer (Bharatanatya). Distinguished exponent and teacher who has trained generations of classical dancers.",
+            fullBio: "Guru Latha Laxmish is an eminent Bharatanatya guru and performer with a rich artistic lineage. Known for her rigorous adavu training, expressive abhinaya, and mastery of traditional margam repertoire, she serves as a revered guru guiding students towards stage mastery and classical excellence.",
             highlights: [
-              "Renowned Bharatanatya Guru & Performer",
+              "Bharatanatya Guru & Performer",
               "Master of Traditional Margam Repertoire & Abhinaya",
               "Decades of Dedicated Classical Teaching Experience",
               "Revered Mentor for Post-Graduate Dance Candidates"
@@ -341,16 +341,16 @@ export const TRANSLATIONS = {
           {
             id: "thanuja-jain",
             name: "Guru Thanuja Jain",
-            designation: "Renowned Guru and Performer (Bharatanatya)",
+            designation: "Guru and Performer (Bharatanatya)",
             department: "Bharatanatya",
             stampCategory: "NATYA",
             image: "/images/thanuja-jain.webp",
             fallbackImage: "/images/thanuja-jain.jpg",
             phone: null,
-            shortBio: "Renowned Guru and Performer (Bharatanatya). Acclaimed soloist, choreographer, and guru devoted to traditional Bharatanatya preservation.",
+            shortBio: "Guru and Performer (Bharatanatya). Acclaimed soloist, choreographer, and guru devoted to traditional Bharatanatya preservation.",
             fullBio: "Guru Thanuja Jain is an acclaimed Bharatanatya performer, choreographer, and esteemed guru. Known for her graceful stage presence, dynamic nritta, and insightful choreography, she mentors students in the spiritual, theatrical, and technical dimensions of Bharatanatya.",
             highlights: [
-              "Renowned Bharatanatya Guru & Choreographer",
+              "Bharatanatya Guru & Choreographer",
               "Acclaimed Stage Soloist & Classical Exponent",
               "Expert in Nritta, Abhinaya, and Natyashastra Aesthetics",
               "Revered Mentor at BMSSA"
@@ -878,7 +878,7 @@ export const TRANSLATIONS = {
       messagePlaceholder: "Ask about syllabus, document verification, or admission timelines...",
       submitBtn: "Send Enquiry via WhatsApp Desk",
       confidentialNote: "🔒 Your information is held confidential for Academy admission purposes only.",
-      successHeading: "✓ Thank You! Enquiry Submitted.",
+      successHeading: "Thank you, your enquiry is on its way",
       successDesc: "Your enquiry has been received. A pre-filled WhatsApp conversation has also been prepared for your convenience.",
       submitAnotherBtn: "Submit Another Enquiry"
     },
@@ -940,7 +940,7 @@ export const TRANSLATIONS = {
       text: "ಕರ್ನಾಟಕ ಸಂಗೀತ ಮತ್ತು ಭರತನಾಟ್ಯದಲ್ಲಿ ಪ್ರದರ್ಶನ ಕಲೆಗಳ ಸ್ನಾತಕೋತ್ತರ (MPA) ಪದವಿ",
       whatsappEnquiry: "ವಾಟ್ಸಾಪ್ ವಿಚಾರಣೆ",
       affiliation: "ಕನ್ನಡ ವಿಶ್ವವಿದ್ಯಾಲಯ, ಹಂಪಿ ಮಾನ್ಯತೆ ಪಡೆದಿದೆ",
-      newsBadge: "ಸಿಹಿ ಸುದ್ದಿ!",
+      newsBadge: "ಸಿಹಿ ಸುದ್ದಿ",
       newsLines: [
         "MPA 2026-27 ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ವಿಸ್ತರಿಸಲಾಗಿದೆ.",
         "ಅರ್ಜಿ ಸಲ್ಲಿಸಲು ಇನ್ನೂ ಸಮಯವಿದೆ. ಪ್ರವೇಶ ಮುಂದುವರಿದಿದೆ.",
@@ -1806,7 +1806,7 @@ export const TRANSLATIONS = {
       messagePlaceholder: "ಪಠ್ಯಕ್ರಮ, ದಾಖಲೆಗಳ ಪರಿಶೀಲನೆ ಅಥವಾ ಪ್ರವೇಶ ದಿನಾಂಕಗಳ ಕುರಿತು ನಿಮ್ಮ ಪ್ರಶ್ನೆಗಳನ್ನು ಬರೆಯಿರಿ...",
       submitBtn: "ವಾಟ್ಸಾಪ್ ಡೆಸ್ಕ್ ಮೂಲಕ ವಿಚಾರಣೆ ಕಳುಹಿಸಿ",
       confidentialNote: "🔒 ನಿಮ್ಮ ಮಾಹಿತಿಯನ್ನು ಕೇವಲ ಅಕಾಡೆಮಿಯ ಪ್ರವೇಶ ಉದ್ದೇಶಗಳಿಗಾಗಿ ಮಾತ್ರ ಗೌಪ್ಯವಾಗಿ ಇರಿಸಲಾಗುತ್ತದೆ.",
-      successHeading: "✓ ಧನ್ಯವಾದಗಳು! ವಿಚಾರಣೆಯನ್ನು ಸಲ್ಲಿಸಲಾಗಿದೆ.",
+      successHeading: "ಧನ್ಯವಾದಗಳು, ನಿಮ್ಮ ವಿಚಾರಣೆ ತಲುಪುತ್ತಿದೆ",
       successDesc: "ನಿಮ್ಮ ವಿಚಾರಣೆಯನ್ನು ಸ್ವೀಕರಿಸಲಾಗಿದೆ. ನಿಮ್ಮ ಅನುಕೂಲಕ್ಕಾಗಿ ವಾಟ್ಸಾಪ್ ಸಂದೇಶವನ್ನು ಸಿದ್ಧಪಡಿಸಲಾಗಿದೆ.",
       submitAnotherBtn: "ಮತ್ತೊಂದು ವಿಚಾರಣೆ ಸಲ್ಲಿಸಿ"
     },
